@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Inception U-Net with edge-aware, distance-map and pixel-correlation boundary losses"
+abstract: "Inception U-Net with edge-aware, distance-map and pixel-correlation boundary losses for sharper semantic segmentation"
+authors:
+  - family-names: Shivwanshi
+    given-names: "Resham Raj"
+    affiliation: "School of Computer Science, UPES, Dehradun, India"
+repository-code: "https://github.com/reshamrajs/Inception-net-with-edge-aware-distance-map-pixel-correlation-boundary-loss"
+keywords:
+  - "boundary-loss"
+  - "deep-learning"
+  - "inception"
+  - "medical-imaging"
+  - "semantic-segmentation"
+  - "unet"
